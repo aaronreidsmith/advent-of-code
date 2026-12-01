@@ -4,7 +4,7 @@ import scala.annotation.tailrec
 import scala.util.Try
 
 object AdventOfCode {
-  private val years = 2015 to 2025
+  private val years = 2015 to 2026
   private val days  = 1 to 25
 
   def main(args: Array[String]): Unit = {
