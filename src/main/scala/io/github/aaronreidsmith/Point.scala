@@ -41,6 +41,9 @@ case class Point(x: Int, y: Int) {
   } yield Point(x + dx, y + dy)
 
   def manhattanDistance(that: Point): Int = (this.x - that.x).abs + (this.y - that.y).abs
+
+  def clockwise: Point        = Point(y, -x)
+  def counterClockwise: Point = Point(-y, x)
 }
 
 object Point {
